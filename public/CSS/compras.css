@@ -1,0 +1,87 @@
+
+/*DAR VUELTA ALA IMAGEN*/
+.hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0; /* Comienza oculto */
+}
+
+.img-container:hover .hover-img {
+    opacity: 1; /* Muestra la imagen de hover */
+}
+
+/*BOTONES*/
+
+.btnSeleccion {
+    border: 2.5px solid black;
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s;
+    width: 160px;
+    font: small-caps 100%/200% serif;
+    font-size: 12px;
+    padding: 5px;
+    cursor: pointer;
+}
+.btnSeleccion:hover {
+    background-color: black;
+    color: white;
+}
+
+/*DISTANCIA DE LA PAGINACION*/
+.paginacion{
+    padding-top: 20px;
+    
+}
+
+
+/*APARECE TEXTO VISTA RAPIDA*/
+
+.img-container {
+    position: relative; 
+    overflow: hidden; 
+}
+
+.overlay {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white; 
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    transition: bottom 0.3s ease; 
+}
+.img-container:hover .overlay {
+    bottom: 0;
+}
+
+/*Boton inicio*/
+.inicio {
+    color: #999;
+    cursor: pointer;
+
+}
+
+.inicio:hover {
+    color: black;
+}
+
+.fijo {
+    color: black ;
+}
+
+.ProductosCategoria{
+    padding-top: 40px;
+    border-bottom: 1px solid #999;
+    cursor: pointer;
+    
+}
+/*CAMBIAR LA LETRA DE LA PAGINA WEB*/
+.container{
+    font: small-caps 100%/200% serif;
+}

@@ -1,0 +1,66 @@
+/* Estilos generales */
+.container {
+    font: small-caps 100%/200% serif;
+}
+
+/* Estilo para las tablas */
+.table {
+    border: 2px solid black; /* Borde negro */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 20px;
+}
+
+.table-light {
+    background-color: #f9f9f9; /* Fondo blanco claro para el encabezado */
+}
+
+.table th, .table td {
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid black; /* Bordes de las celdas */
+}
+
+.table th {
+    background-color: #f1f1f1;
+    font-weight: bold;
+}
+
+/* Botón de Eliminar */
+.btn-danger {
+    border: 1px solid red; /* Borde negro */
+    background-color: white; /* Fondo blanco */
+    color: red; /* Letras negras */
+    font: small-caps 100%/200% serif; /* Estilo de fuente */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: red; /* Fondo negro al pasar el mouse */
+    color: white; /* Letras blancas al pasar el mouse */
+}
+
+.btn-custom {
+    border: 2px solid black;
+    background-color: white; 
+    color: black; 
+    border-radius: 0; 
+    width: 200px; 
+    padding: 10px; 
+    font: small-caps 100%/200% serif;
+    transition: background-color 0.3s, color 0.3s;
+    display: block; 
+    margin: 0 auto;
+}
+
+.btn-custom:hover {
+    background-color: black; 
+    color: white;
+    cursor: pointer; 
+}
+
+.table img {
+    max-width: 80px; 
+    height: auto; 
+    object-fit: contain;
+}
+

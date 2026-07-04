@@ -1,0 +1,109 @@
+/*TAMAÑO DE LOS TEXTOS*/
+.NombrePrenda{
+    border-bottom: 3px solid black; /* Cambia el grosor y el color si lo deseas */
+    padding: 10px; /* Añade un poco de espacio interno, si es necesario */
+}
+.PrecioPrenda{
+    margin: 10px;
+}
+.TextoTallas{
+    margin: 10px;
+}
+
+/*Boton inicio*/
+.atras {
+    color: #999;
+    cursor: pointer;
+}
+
+.atras:hover {
+    color: black;
+}
+
+.fijo {
+    color: black ;
+}
+
+/*BOTONES*/
+
+.btnSeleccion {
+    border: 2.5px solid black;
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s; 
+    width: 160px;
+    font: small-caps 100%/200% serif;
+    font-size: 12px;
+    padding: 5px;
+    cursor: pointer;
+}
+.btnSeleccion:hover {
+    background-color: black;
+    color: white; 
+}
+/* Estilo personalizado para el botón de "INICIA SESIÓN" */
+.btnIniciaSesion {
+    border: 2.5px solid black;
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s; 
+    width: 160px;
+    font: small-caps 100%/200% serif;
+    font-size: 12px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+/* Efecto hover */
+.btnIniciaSesion:hover {
+    background-color: black;
+    color: white;
+}
+/*EFECTO DEL MAUS DE PRODUCTOS RELACIONADOS*/
+.hover-img {
+    position: absolute;  /*se situan al mismo sitio*/
+    top: 0;
+    left: 0;
+    opacity: 0; /* Comienza transparente */
+}
+
+.img-container:hover .hover-img {
+    opacity: 1;
+}
+
+
+/*APARECE TEXTO "VISTA RAPIDA"*/
+
+.img-container {
+    position: relative; /* Para posicionar el overlay */
+    overflow: hidden; /* Ocultar el contenido que desborde el contenedor */
+}
+
+.overlay {
+    position: absolute;
+    bottom: -50px; /* Comienza fuera de la vista */
+    left: 0;
+    width: 100%;
+    height: 50px; /* Ajusta la altura según sea necesario */
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white; 
+    display: flex; /* Para centrar el texto */
+    /*CENTRAL EL TEXTO*/
+    align-items: center; 
+    justify-content: center; 
+    transition: bottom 0.3s ease;
+}
+
+.img-container:hover .overlay {
+    bottom: 0; /* Cuando se pasa el mouse, muestra la superposición */
+}
+
+/*CAMBIAR LA LETRA DE LA PAGINA WEB*/
+.container{
+    font: small-caps 100%/200% serif;
+}
+
+.Separador{
+    border-bottom: 3px solid black;
+    margin-bottom: 30px;
+}
